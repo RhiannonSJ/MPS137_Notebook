@@ -15,25 +15,26 @@ When a system is in an eigenstate of a given measurement, there is no quantum un
 
 #### Physical Examples and Parallels
 
-#### The Musical Note Metaphor
-Imagine listening to sound waves:
-* **Superposition State:** A complex chord played on a guitar is a mix of many different frequencies at once. 
-* **Eigenstate:** Striking a single tuning fork tuned to $440\text{ Hz}$ produces a pure, isolated tone. If you measure its frequency, you will get **$440\text{ Hz}$ every single time with 100% certainty**. 
+> **The Musical Note Metaphor**
+>   Imagine listening to sound waves:
+>   * **Superposition State:** A complex chord played on a guitar is a mix of many different frequencies at once. 
+>   * **Eigenstate:** Striking a single tuning fork tuned to $440\text{ Hz}$ produces a pure, isolated tone. If you measure its frequency, you will get **$440\text{ Hz}$ every single time with 100% certainty**. 
+>
+> In this analogy, the pure note is an eigenstate of frequency, and $440\text{ Hz}$ is its eigenvalue.
 
-In this analogy, the pure note is an eigenstate of frequency, and $440\text{ Hz}$ is its eigenvalue.
+> **Physical Example: Hydrogen Atom Energy Levels**
+>  Consider an electron bound within a hydrogen atom:
+>  * The fixed electron orbits ($n = 1, 2, 3, \dots$) correspond to stationary quantum states.
+>  * Each stationary state is an **energy eigenstate** (described by a wave function $\psi_n$).
+>  * If an electron is in the ground state ($n = 1$), measuring its energy will **always** yield $-13.6\text{ eV}$. You will never get a random spread of values—the outcome is fixed because the electron is in a pure energy eigenstate.
 
-#### Physical Example: Hydrogen Atom Energy Levels
-Consider an electron bound within a hydrogen atom:
-* The fixed electron orbits ($n = 1, 2, 3, \dots$) correspond to stationary quantum states.
-* Each stationary state is an **energy eigenstate** (described by a wave function $\psi_n$).
-* If an electron is in the ground state ($n = 1$), measuring its energy will **always** yield $-13.6\text{ eV}$. You will never get a random spread of values—the outcome is fixed because the electron is in a pure energy eigenstate.
-
-#### Application to Neutrinos: Flavour vs. Mass Eigenstates
-In particle physics, eigenstates depend on **what** you are measuring:
-* **Flavour Eigenstate ($\nu_e, \nu_\mu, \nu_\tau$):** An eigenstate of the weak interaction. If you measure how a neutrino interacts in a detector, it will produce **100% definitely** a specific charged lepton (electron, muon, or tau).
-* **Mass Eigenstate ($\nu_1, \nu_2, \nu_3$):** An eigenstate of mass/energy. If you measure the mass of the state, it has **100% definitely** a single rest mass ($m_1, m_2,$ or $m_3$).
-
-Because flavour eigenstates are not mass eigenstates, a neutrino produced with a definite flavour exists as a superposition of different mass eigenstates as it propagates through space.
+> **Application to Neutrinos: Flavour vs. Mass Eigenstates**
+>
+>   In particle physics, eigenstates depend on **what** you are measuring:
+>   * **Flavour Eigenstate ($\nu_e, \nu_\mu, \nu_\tau$):** An eigenstate of the weak interaction. If you measure how a neutrino interacts in a detector, it will produce **100% definitely** a specific charged lepton (electron, muon, or tau).
+>   * **Mass Eigenstate ($\nu_1, \nu_2, \nu_3$):** An eigenstate of mass/energy. If you measure the mass of the state, it has **100% definitely** a single rest mass ($m_1, m_2,$ or $m_3$).
+>
+>   Because flavour eigenstates are not mass eigenstates, a neutrino produced with a definite flavour exists as a superposition of different mass eigenstates as it propagates through space.
 
 ### Flavour Identification vs. Mass Eigenstates
 
