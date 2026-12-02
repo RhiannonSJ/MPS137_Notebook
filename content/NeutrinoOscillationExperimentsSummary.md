@@ -1,4 +1,4 @@
-# 1. Long-Baseline Accelerator Experiments
+# Long-Baseline Accelerator Experiments
 
 ## T2K (Tokai to Kamioka)
 
@@ -76,7 +76,7 @@
 
 [^3]: B. Abi et al. (DUNE Collaboration), "Deep Underground Neutrino Experiment (DUNE), Far Detector Technical Design Report, Volume I," JINST 15, T08008 (2020).[cite: 1]
 
-# 2. Short-Baseline Accelerator Experiments (eV-Scale Sterile Searches)
+# Short-Baseline Accelerator Experiments (eV-Scale Sterile Searches)
 
 ## MicroBooNE & SBN Program (Short-Baseline Neutrino)
 
@@ -117,7 +117,7 @@
 
 [^5]: A. A. Aguilar-Arevalo et al. (MiniBooNE Collaboration), "Significant Excess of Electronlike Events in the MiniBooNE Short-Baseline Neutrino Experiment," Phys. Rev. Lett. 121, 221801 (2018).[cite: 1]
 
-# 3. Reactor Neutrino Experiments
+# Reactor Neutrino Experiments
 
 ## Daya Bay
 
@@ -156,7 +156,7 @@
 [^7]: F. An et al. (JUNO Collaboration), "Neutrino Physics with JUNO," J. Phys. G: Nucl. Part. Phys. 43, 030401 (2016).[cite: 1]
 [^8]: JUNO Collaboration, "First Measurement of Reactor Antineutrino Spectrum and Oscillation Parameters at JUNO," Nature (2026).[cite: 1]
 
-# 4. Astrophysical and Atmospheric Source Experiments
+# Astrophysical and Atmospheric Source Experiments
 
 ## Super-Kamiokande (SK)
 

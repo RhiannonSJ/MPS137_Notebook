@@ -1,6 +1,11 @@
 # Introduction to Neutrino Oscillations
 
-## 1. Physics of Neutrino Oscillations
+## High-level overview of the concept
+
+...
+
+
+## Physics of Neutrino Oscillations
 
 ### Definition of terms: Eigenstates [Not Examinable]
 
@@ -10,20 +15,20 @@ When a system is in an eigenstate of a given measurement, there is no quantum un
 
 #### Physical Examples and Parallels
 
-#### 1. The Musical Note Metaphor
+#### The Musical Note Metaphor
 Imagine listening to sound waves:
 * **Superposition State:** A complex chord played on a guitar is a mix of many different frequencies at once. 
 * **Eigenstate:** Striking a single tuning fork tuned to $440\text{ Hz}$ produces a pure, isolated tone. If you measure its frequency, you will get **$440\text{ Hz}$ every single time with 100% certainty**. 
 
 In this analogy, the pure note is an eigenstate of frequency, and $440\text{ Hz}$ is its eigenvalue.
 
-#### 2. Physical Example: Hydrogen Atom Energy Levels
+#### Physical Example: Hydrogen Atom Energy Levels
 Consider an electron bound within a hydrogen atom:
 * The fixed electron orbits ($n = 1, 2, 3, \dots$) correspond to stationary quantum states.
 * Each stationary state is an **energy eigenstate** (described by a wave function $\psi_n$).
 * If an electron is in the ground state ($n = 1$), measuring its energy will **always** yield $-13.6\text{ eV}$. You will never get a random spread of values—the outcome is fixed because the electron is in a pure energy eigenstate.
 
-#### 3. Application to Neutrinos: Flavour vs. Mass Eigenstates
+#### Application to Neutrinos: Flavour vs. Mass Eigenstates
 In particle physics, eigenstates depend on **what** you are measuring:
 * **Flavour Eigenstate ($\nu_e, \nu_\mu, \nu_\tau$):** An eigenstate of the weak interaction. If you measure how a neutrino interacts in a detector, it will produce **100% definitely** a specific charged lepton (electron, muon, or tau).
 * **Mass Eigenstate ($\nu_1, \nu_2, \nu_3$):** An eigenstate of mass/energy. If you measure the mass of the state, it has **100% definitely** a single rest mass ($m_1, m_2,$ or $m_3$).
@@ -95,7 +100,11 @@ $$
 
 Thus, there is no single "mass of a muon neutrino".
 
-## 2. Quantum Mechanical Propagation and Probability
+### Matter Effects
+
+... 
+
+## Quantum Mechanical Propagation and Probability
 
 ### Wavefunction Evolution in Space
 
@@ -119,7 +128,7 @@ $$
 
 where $\Delta m_{kj}^2 \equiv m_k^2 - m_j^2$ known as the "mass-squared splitting".
 
-## 3. Experimental Measurement Regimes and $L/E$ Optimization
+## Experimental Measurement Regimes and $L/E$ Optimization
 
 To measure specific parameters ($\Delta m_{ij}^2, \theta_{ij}$), an experiment must match its baseline distance $L$ and energy $E$ to the scale of the mass splitting:
 
@@ -150,7 +159,7 @@ If the initial neutrino flavour is (anti-)electron and the L/E range spans many 
 
 If the initial neutrino flavour is (anti-)muon, and the L/E range only extends to a few thousand km/GeV, such as in accelerator or atmospheric neutrino oscillation experimental setups, it is possible to measure the 'slow' mass splitting, $\Delta m_{3l}^{2}$.
 
-## 4. Experimental Setups: Near/Far Detectors vs. Flux Modeling
+## Experimental Setups: Near/Far Detectors vs. Flux Modeling
 
 ### Two-Detector Setup (Accelerator Beams)
 
@@ -163,7 +172,7 @@ For artificial beams (e.g., DUNE, Hyper-K), experiments utilize a **Near Detecto
 
 For natural sources (the Sun, atmospheric showers), placing a near detector at the source is impossible. Experiments rely on high-precision theoretical models of source flux (e.g., Bahcall's Standard Solar Model) and the known source-to-detector baseline ($L$).
 
-## 5. Summary of Key Knowledge Confirmed by 20th Century Physics
+## Summary of Key Knowledge Confirmed by 20th Century Physics
 
 By the end of the 20th century, neutrino experiments confirmed four fundamental pillars:
 
@@ -171,7 +180,7 @@ By the end of the 20th century, neutrino experiments confirmed four fundamental 
 2. **Neutrino Oscillations:** Neutrinos change flavour as they travel.
 3. **Non-Zero Neutrino Mass:** Oscillations require $\Delta m_{ij}^2 \neq 0$, proving at least two neutrino mass states are non-zero.
 
-## 6. Open Questions at the End of the 20th Century
+## Open Questions at the End of the 20th Century
 
 ### Mass Generation Mechanism
 

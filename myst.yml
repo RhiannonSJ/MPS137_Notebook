@@ -14,8 +14,6 @@ project:
       title: Long Baseline Neutrino Oscillation Experiments
     - file: content/NeutrinoOscillationStats.md
       title: Statistical Methods for Neutrino Oscillation Analysis
-    #- file: content/NeutrinoOscillationResults.md
-    #  title: Neutrino Oscillation Parameter Measurements
     - file: content/JargonBusting.md
       title: Jargon Busting
 

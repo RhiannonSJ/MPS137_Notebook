@@ -1,6 +1,6 @@
 # Fundamental Neutrino Physics and Introduction
 
-## 1. The Standard Model and Where Neutrinos Fit In
+## The Standard Model and Where Neutrinos Fit In
 
 The **Standard Model (SM) of Particle Physics** is the theoretical framework describing all known fundamental matter and three of the four fundamental forces: electromagnetism, the weak interaction, and the strong interaction (excluding gravity).
 
@@ -75,7 +75,7 @@ Neutrinos ($\nu_e, \nu_\mu, \nu_\tau$) are neutral leptons ($Q=0, C=0$) with spi
 
 ---
 
-## 2. Neutrino Sources and Production Mechanisms in Nature
+## Neutrino Sources and Production Mechanisms in Nature
 
 Neutrinos are produced by many different elements of nature, including nuclear reactions, particle decays, and astrophysical processes across the history of the universe. 
 We've also established methods of producing them ourselves. 
@@ -96,7 +96,7 @@ Below is a brief overview of some of the production mechanisms and sources.
 
 ---
 
-## 3. Neutrino Energies, Cross-Sections, and Experimental Design Implications
+## Neutrino Energies, Cross-Sections, and Experimental Design Implications
 
 ### Energy Spectrum vs. Cross-Section
 
@@ -136,7 +136,7 @@ To detect neutrinos efficiently given their tiny cross-section, experiments must
 
 ---
 
-## 4. History of Discovery: The Three Active Flavours
+## History of Discovery: The Three Active Flavours
 
 | | Historical discovery timeline|
 |:---|:---|
@@ -146,7 +146,7 @@ To detect neutrinos efficiently given their tiny cross-section, experiments must
 |1989 |LEP Z⁰ width measurements prove N_ν = 2.984 ± 0.008 [^3]
 |2000 |DONUT Collaboration directly observes ν_τ (Fermilab Tevatron) [^4]
 
-### 1. Proposal and Discovery of Electron Neutrino ($\nu_e$)
+### Proposal and Discovery of Electron Neutrino ($\nu_e$)
 
 * **Problem (1930):** Beta decay at rest ($\text{X}_A \rightarrow \text{X}_B + e^-$) produced a continuous electron energy spectrum instead of a discrete peak, seemingly violating energy/momentum conservation.
 * **Pauli's Hypothesis:** Proposed a neutral, light spin-$1/2$ particle emitted alongside the electron which could not have been detected.
@@ -160,7 +160,7 @@ To detect neutrinos efficiently given their tiny cross-section, experiments must
 
 ![image](images/neutrinoDiscovery.jpg)
 
-### 2. Proposal and Discovery of Muon Neutrino ($\nu_\mu$)
+### Proposal and Discovery of Muon Neutrino ($\nu_\mu$)
 
 Once the muon had been discovered, and the existence of an associated neutrino was determined, the question of whether or not that neutrino was the same as the one associated with the electron became pertinent. 
 
@@ -172,7 +172,7 @@ Once the muon had been discovered, and the existence of an associated neutrino w
   3. A $13.5 \text{ m}$ steel shield stopped all charged particles ($\mu, \pi$).
   4. The purified neutrino beam hit a 10-ton spark chamber, producing **only muons** ($\nu_\mu + n \rightarrow \mu^- + p$) and **zero electrons**, proving $\nu_\mu$ is a distinct flavour.
 
-### 3. Proposal and Discovery of Tau Neutrino ($\nu_\tau$)
+### Proposal and Discovery of Tau Neutrino ($\nu_\tau$)
 
 * **Prediction (1975):** Followed Martin Perl's discovery of the $\tau$ lepton at SLAC.
 * **Challenge:** Tau neutrinos cannot be produced in pion decay due to mass thresholds; they require decay of heavy charmed mesons ($D_s \rightarrow \tau + \nu_\tau$), demanding $800 \text{ GeV}$ protons.
@@ -180,7 +180,7 @@ Once the muon had been discovered, and the existence of an associated neutrino w
 
 ---
 
-## 5. Constraint on Active Neutrino Flavours: LEP $Z^0$ Width Limit
+## Constraint on Active Neutrino Flavours: LEP $Z^0$ Width Limit
 
 At CERN's Large Electron-Positron Collider (LEP), the combined ALEPH, DELPHI, L3, and OPAL collaborations measured the $Z^0$ resonance curve at $\sqrt{s} \approx 91.2 \text{ GeV}$ [^3].
 
@@ -206,7 +206,7 @@ $$
 
 This explicitly proved that **there are exactly three light active neutrino flavours** in nature.
 
-## 6. Summary of Confirmed Neutrino Properties (c. 2001)
+## Summary of Confirmed Neutrino Properties (c. 2001)
 
 By the turn of the 21st century, marked by the DONUT collaboration's direct observation of the tau neutrino in 2000[^4] and the definitive resolution of the solar and atmospheric neutrino anomalies by Super-Kamiokande and SNO[^5], experimental particle physics had established several foundational properties of neutrinos. 
 

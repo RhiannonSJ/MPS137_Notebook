@@ -1,6 +1,6 @@
 # Long Baseline Neutrino Oscillation Experiments 
 
-## 1. Classification of Neutrino Oscillation Experiments
+## Classification of Neutrino Oscillation Experiments
 
 Neutrino oscillation experiments measure how the flavour composition of a source of neutrinos changes as it travels over a distance $L$. Experiments fall into two fundamental operational classes:
 
@@ -12,7 +12,7 @@ For low-energy electron (anti)neutrinos ($E_\nu < m_\mu c^2 \approx 105.7\text{ 
 
 ---
 
-## 2. Neutrino Sources, Production Mechanisms, and Detection
+## Neutrino Sources, Production Mechanisms, and Detection
 
 Neutrino experiments rely on different natural and artificial production mechanisms, each yielding distinct energy spectra and sensitivity to different PMNS matrix parameters ($\theta_{12}, \theta_{23}, \theta_{13}$, and $\delta_{\text{CP}}$).
 
@@ -30,7 +30,7 @@ Neutrino experiments rely on different natural and artificial production mechani
 
 ---
 
-## 3. Detector Technologies and Event Signatures
+## Detector Technologies and Event Signatures
 
 To distinguish between neutrino flavours, detectors identify the charged lepton produced in Charged-Current (CC) interactions ($\nu_\ell + N \rightarrow \ell^- + X$).
 
@@ -47,7 +47,7 @@ To distinguish between neutrino flavours, detectors identify the charged lepton 
 
 ---
 
-## 4. Current-Generation Experiment: T2K
+## Current-Generation Experiment: T2K
 
 The **T2K (Tokai to Kamioka)** experiment in Japan is a second-generation long-baseline neutrino oscillation experiment [^1].
 
@@ -75,7 +75,7 @@ The **T2K (Tokai to Kamioka)** experiment in Japan is a second-generation long-b
 
 ---
 
-## 5. Next-Generation Experiment: Hyper-Kamiokande
+## Next-Generation Experiment: Hyper-Kamiokande
 
 **Hyper-Kamiokande (Hyper-K)** is the flagship successor to T2K, featuring an upgraded beam intensity and a massive new far detector [^3].
 
@@ -87,7 +87,7 @@ The **T2K (Tokai to Kamioka)** experiment in Japan is a second-generation long-b
 
 ---
 
-## 6. Next-Generation Experiment: DUNE
+## Next-Generation Experiment: DUNE
 
 The **Deep Underground Neutrino Experiment (DUNE)** is an international long-baseline experiment based in the United States [^4].
 

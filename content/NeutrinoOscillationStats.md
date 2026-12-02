@@ -1,6 +1,6 @@
 # Statistical Methods in Particle Data Analysis
 
-## 1. Introduction
+## Introduction
 
 The primary goal of experimental particle physics is to validate theoretical predictions and test physical hypotheses in a fair, unbiased, and repeatable manner. Because fundamental interactions in quantum mechanics and particle physics are inherently probabilistic, direct predictions often cannot be made on an event-by-event basis. Instead, we predict **probability distributions** for observable quantities.
 
@@ -11,7 +11,7 @@ Monte Carlo simulations[^1] are computational tools used to model theoretical pr
 
 ---
 
-## 2. Mathematical Foundations of Random Walks & Gaussian Models
+## Mathematical Foundations of Random Walks & Gaussian Models
 
 To build intuition for complex multi-parameter data fits, we model particle trajectories as 2D random walks driven by underlying angular probability distributions. Also known as Monte Carlo simulations.
 
@@ -85,9 +85,9 @@ $$\sigma_{\text{obs}} = \frac{\sigma_\theta}{\sqrt{N}}$$
 
 ---
 
-## 3. Parameter Estimation & Goodness-of-Fit Metrics
+## Parameter Estimation & Goodness-of-Fit Metrics
 
-### 3.1 Pearson's $\chi^2$ Test Statistic for Binned Data
+### Pearson's $\chi^2$ Test Statistic for Binned Data
 
 The **chi-square ($\chi^2$) test statistic** quantifies the total discrepancy between a set of measured experimental data and a theoretical model, normalized by the measurement uncertainties.
 
@@ -113,7 +113,7 @@ Dividing $\chi^2$ by the degrees of freedom, $\nu$, gives the **reduced chi-squa
 - $\chi^2 / \text{ndof} \ll 1$: Overestimation of uncertainties ($\sigma_i$) or over-parameterisation.
 - $\chi^2 / \text{ndof} \gg 1$: Poor fit, missing systematic uncertainties, or incorrect physical model.
 
-### 3.2 Hypothesis Testing & $p$-values
+### Hypothesis Testing & $p$-values
 
 In experimental physics, **hypothesis testing** provides a formal framework for deciding whether observed data is consistent with a baseline theoretical model or whether it points to new physical phenomena. This baseline model is known as the **null hypothesis ($H_0$)**—for example, the assumption that any apparent discrepancy between observed data and the Standard Model is simply due to random statistical fluctuations rather than a new signal. To test $H_0$, we compare it against an alternative hypothesis ($H_1$) by quantifying how well $H_0$ explains the data.
 
@@ -127,6 +127,8 @@ where $f(z; k)$ is the $\chi^2$ probability density function for $k = \text{ndof
 
 $$f(z; k) = \frac{1}{2^{k/2}\Gamma(k/2)} z^{(k/2)-1} e^{-z/2}$$
 
+A small p-value indicates that your data is unlikely to be explained by random experimental fluctuations, signaling either a flaw in your apparatus or new physics, whereas a large p-value shows that your measurements are consistent with the theoretical prediction (null hypothesis) within the expected experimental uncertainty.
+
 > **Analogy — A Courtroom Trial:** Think of hypothesis testing like a criminal trial where the defendant is presumed innocent until proven guilty. Here, **innocence is the null hypothesis ($H_0$)**, and the experimental data is the **evidence** presented in court. The **$p$-value** asks: "If the defendant were truly innocent, how likely would it be to see evidence this suspicious purely by coincidence?" A large $p$-value means the evidence is easily explained by bad luck or coincidence, so we retain the presumption of innocence ($H_0$). Conversely, a tiny $p$-value means such damning evidence would almost never arise by chance alone, giving us grounds to reject $H_0$ in favour of guilt ($H_1$).
 
 ![image](images/p-valueExample.png)
@@ -139,9 +141,9 @@ In this example, the p-value is extremely close to 0\%, which means it's very un
 
 ---
 
-## 4. Parameter Minimisation & Uncertainty Extraction
+## Parameter Minimisation & Uncertainty Extraction
 
-### 4.1 1D Minimisation Profile
+### 1D Minimisation Profile
 
 To measure a parameter $\theta_{\text{phys}}$ that cannot be directly calculated from a single observable:
 1. Define a grid of candidate parameter values $\theta^{(j)} \in [\theta_{\text{min}}, \theta_{\text{max}}]$.
@@ -159,7 +161,7 @@ $$\Delta \chi^2(\theta) = \chi^2(\theta) - \chi^2_{\text{min}} = 1.0$$
 
 The bounds $\theta_{\text{low}}, \theta_{\text{high}}$ satisfy $\chi^2(\theta_{\text{low}}) = \chi^2(\theta_{\text{high}}) = \chi^2_{\text{min}} + 1$.
 
-### 4.2 Multi-Parameter Degeneracy & 2D Profiles
+### Multi-Parameter Degeneracy & 2D Profiles
 
 When two model parameters (e.g., step dispersion $\sigma_\theta$ and step number $N_{\text{steps}}$) affect observables in correlated ways, 1D minimisation along a single axis fails to yield a global minimum.
 
@@ -185,9 +187,9 @@ $$\Delta\chi^2 = \chi_{ij}^2(x_{i}, y_{j}) - \chi^2_{\text{min}}$$
 
 ---
 
-## 5. Application to Neutrino Oscillation Physics
+## Application to Neutrino Oscillation Physics
 
-### 5.1 Physics Model vs. Observables
+### Physics Model vs. Observables
 
 In three-flavour neutrino oscillations, the transition probability $P_{\alpha \rightarrow \beta}(L, E)$ is governed by the PMNS (Pontecorvo-Maki-Nakagawa-Sakata) mixing matrix $U$ and mass-squared differences $\Delta m_{ij}^2$[^7]:
 
@@ -203,7 +205,7 @@ $$P_{\alpha \to \beta}(L, E) = \sum_{k,j=1}^3 U_{\alpha k}^* U_{\beta k} U_{\alp
 $$U = \begin{pmatrix} 1 & 0 & 0 \\ 0 & c_{23} & s_{23} \\ 0 & -s_{23} & c_{23} \end{pmatrix} \begin{pmatrix} c_{13} & 0 & s_{13} e^{-i\delta_{\text{CP}}} \\ 0 & 1 & 0 \\ -s_{13} e^{i\delta_{\text{CP}}} & 0 & c_{13} \end{pmatrix} \begin{pmatrix} c_{12} & s_{12} & 0 \\ -s_{12} & c_{12} & 0 \\ 0 & 0 & 1 \end{pmatrix}$$
 where $c_{ij} = \cos\theta_{ij}$ and $s_{ij} = \sin\theta_{ij}$.
 
-### 5.2 Interpreting Global NuFIT Fits
+### Interpreting Global NuFIT Fits
 
 Global analysis groups (such as **NuFIT**) perform multi-parameter $\chi^2$ minimisations over global datasets (accelerator, reactor, solar, and atmospheric experiments)[^8]. The results of a recent iteration of such an analysis are shown below[^9].
 
